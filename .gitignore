@@ -1,0 +1,16 @@
+# Folder Pustaka (Library)
+node_modules/
+vendor/
+
+# Konfigurasi Lokal
+.env
+
+# Folder Hasil Build (opsional)
+dist/
+build/
+bin/
+obj/
+
+# File Sistem
+.DS_Store
+Thumbs.db
